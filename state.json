@@ -1,5 +1,5 @@
 {
- "cursor": "2026-11-27T21:31:26.577000Z",
+ "cursor": "2026-11-28T21:18:34.010000Z",
  "dobrozem_max_id": 22438,
  "dobrozem_seen": [
   "L-000013739",
@@ -21,7 +21,7 @@
  "initialized": true,
  "last_report": "Prozorro/Доброзем: за добу нових лотів і оголошень немає.",
  "last_report_date": "28.11.2026",
- "last_sent": "2026-11-27T22:30:19.085721+00:00",
+ "last_sent": "2026-11-28T21:35:01.271866+00:00",
  "lots": {
   "BRD001-UA-20261010-12243": {
    "address": "Корсунь-шевченківський район/м.корсунь-шевченківський, вул.Перехреста Віталія (колишня 2-го Українського фронту), буд.1;",
@@ -231,96 +231,6 @@
    "reminded": true,
    "status": "unsuccessful",
    "title": "Продаж нерухомого майна державних банків за адресою: Черкаська обл., с. Орловець, вул. Цвітківська, 10",
-   "vat": true
-  },
-  "BSE001-UA-20261022-11407": {
-   "address": "Хлистунівка, Заводська вулиця",
-   "area_ha": null,
-   "auction_date": "2026-10-30T10:05:00.000000Z",
-   "deadline": "2026-10-29T18:00:00.000000Z",
-   "id": "BSE001-UA-20261022-11407",
-   "kind": "продаж майна",
-   "place": "Хлистунівка",
-   "price": 13392.0,
-   "published": "2026-10-22T12:20:57.381000Z",
-   "reminded": true,
-   "status": "unsuccessful",
-   "title": "Щебінь фракції понад 5 до 10 мм включно ВП \"Хлистунівський кар'єр\"",
-   "vat": true
-  },
-  "BSE001-UA-20261022-17589": {
-   "address": "Хлистунівка, Заводська вулиця",
-   "area_ha": null,
-   "auction_date": "2026-10-30T09:00:00.000000Z",
-   "deadline": "2026-10-29T18:00:00.000000Z",
-   "id": "BSE001-UA-20261022-17589",
-   "kind": "продаж майна",
-   "place": "Хлистунівка",
-   "price": 26784.0,
-   "published": "2026-10-22T12:38:06.791000Z",
-   "reminded": true,
-   "status": "unsuccessful",
-   "title": "Щебінь фракції понад 5 до 10 мм включно ВП \"Хлистунівський кар'єр\"",
-   "vat": true
-  },
-  "BSE001-UA-20261022-25348": {
-   "address": "Хлистунівка, Заводська вулиця, 2а",
-   "area_ha": null,
-   "auction_date": "2026-10-30T09:20:00.000000Z",
-   "deadline": "2026-10-29T18:00:00.000000Z",
-   "id": "BSE001-UA-20261022-25348",
-   "kind": "продаж майна",
-   "place": "Хлистунівка",
-   "price": 26784.0,
-   "published": "2026-10-22T12:08:32.772000Z",
-   "reminded": true,
-   "status": "unsuccessful",
-   "title": "Щебінь фракції понад 10 до 20 мм включно ВП \"Хлистунівський кар'єр\"",
-   "vat": true
-  },
-  "BSE001-UA-20261022-57304": {
-   "address": "Хлистунівка, Заводська вулиця",
-   "area_ha": null,
-   "auction_date": "2026-10-30T09:30:00.000000Z",
-   "deadline": "2026-10-29T18:00:00.000000Z",
-   "id": "BSE001-UA-20261022-57304",
-   "kind": "продаж майна",
-   "place": "Хлистунівка",
-   "price": 23040.0,
-   "published": "2026-10-22T11:39:10.091000Z",
-   "reminded": true,
-   "status": "unsuccessful",
-   "title": "Щебінь фракції від 25 до 60 мм ВП \"Хлистунівський кар'єр\"",
-   "vat": true
-  },
-  "BSE001-UA-20261022-76271": {
-   "address": "Хлистунівка, Заводська вулиця, 2а",
-   "area_ha": null,
-   "auction_date": "2026-10-30T10:30:00.000000Z",
-   "deadline": "2026-10-29T18:00:00.000000Z",
-   "id": "BSE001-UA-20261022-76271",
-   "kind": "продаж майна",
-   "place": "Хлистунівка",
-   "price": 13392.0,
-   "published": "2026-10-22T11:51:58.099000Z",
-   "reminded": true,
-   "status": "unsuccessful",
-   "title": "Щебінь фракції понад 10 до 20 мм включно ВП \"Хлистунівський кар'єр\"",
-   "vat": true
-  },
-  "BSE001-UA-20261022-81934": {
-   "address": "Хлистунівка, Заводська вулиця",
-   "area_ha": null,
-   "auction_date": "2026-10-30T09:40:00.000000Z",
-   "deadline": "2026-10-29T18:00:00.000000Z",
-   "id": "BSE001-UA-20261022-81934",
-   "kind": "продаж майна",
-   "place": "Хлистунівка",
-   "price": 11520.0,
-   "published": "2026-10-22T11:36:01.630000Z",
-   "reminded": true,
-   "status": "unsuccessful",
-   "title": "Щебінь фракції від 25 до 60 мм",
    "vat": true
   },
   "BSE001-UA-20261023-84299": {
@@ -811,6 +721,6 @@
   "olx": [],
   "reminders": []
  },
- "subscribers_enc": "gAAAAABrCzHh9xO46SEpNyONbhzi8d_EpEW-4dQ-n-KE_M2Y24TKkoSqjRhI5RlwsICVPLCV1lk3USFfDd5hiTDmo25qBWAt1DD3eq1dVKtVXQy4H0QDdMn1BH6TEXcaGxTrTylgkAKh",
+ "subscribers_enc": "gAAAAABrC0kEGp1PxOG0lVyEJzVKhTWUSIpLNJZhLGGTU1Ux3f08qEkktM-zXfKOOS6bjSu_5Z_bAmbCx4NJAFIBXFH7pL0WKebZGIAN9m7n4aXmuAraQEVWMKcb79pedL6hs-ugeH9m",
  "tg_offset": 657084803
 }
