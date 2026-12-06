@@ -1,5 +1,5 @@
 {
- "cursor": "2026-12-05T21:32:16.400000Z",
+ "cursor": "2026-12-06T21:23:20.712000Z",
  "dobrozem_max_id": 22603,
  "dobrozem_seen": [
   "L-000013739",
@@ -19,9 +19,9 @@
   "L-000021481"
  ],
  "initialized": true,
- "last_report": "⏰ <b>До кінця заявок ≤ 10 днів (2)</b>\n• <b>Корсунь-Шевченківський</b> · банкрутство · старт 40 824 грн\n  аукціон з продажу майна банкрута - ЗАТ \"РОСЬ\" код 14187396 вул.30 років Перемоги, б.70, м.Черкаси, 18029\n  Опубліковано 29.11.2026 · Заявки до 15.12.2026 16:40, торги 15.12.2026 09:55\n  https://prozorro.sale/auction/BRD001-UA-20261129-45781\n• <b>Орловець</b> · продаж майна · 200.0 га · старт 239 400 грн\n  Продаж нерухомого майна державних банків за адресою: Черкаська обл., с. Орловець, вул. Цвітківська, 10\n  Опубліковано 16.11.2026 · Заявки до 15.12.2026 20:00, торги 16.12.2026 12:15\n  https://prozorro.sale/auction/BSE001-UA-20261116-37338",
- "last_report_date": "05.12.2026",
- "last_sent": "2026-12-05T21:44:00.385060+00:00",
+ "last_report": "Prozorro/Доброзем: за добу нових лотів і оголошень немає.",
+ "last_report_date": "06.12.2026",
+ "last_sent": "2026-12-06T21:38:17.578345+00:00",
  "lots": {
   "BRD001-UA-20261019-37841": {
    "address": "Корсунь-шевченківський район/м.корсунь-шевченківський, вул.Перехреста Віталія (колишня 2-го Українського фронту), буд.1;",
@@ -34,7 +34,7 @@
    "price": 45738.0,
    "published": "2026-10-19T07:36:38.065000Z",
    "reminded": true,
-   "status": "active_awarded",
+   "status": "complete",
    "title": "аукціон з продажу майна банкрута - ЗАТ \"РОСЬ\" код 14187396 вул.30 років Перемоги, б.70, м.Черкаси, 18029",
    "vat": false
   },
@@ -49,7 +49,7 @@
    "price": 5568.0,
    "published": "2026-10-19T07:49:24.592000Z",
    "reminded": true,
-   "status": "active_awarded",
+   "status": "complete",
    "title": "аукціон з продажу майна банкрута - ЗАТ \"РОСЬ\" код 14187396 вул.30 років Перемоги, б.70, м.Черкаси, 18029",
    "vat": false
   },
@@ -94,7 +94,7 @@
    "price": 4872.0,
    "published": "2026-10-19T07:52:43.064000Z",
    "reminded": true,
-   "status": "active_awarded",
+   "status": "complete",
    "title": "аукціон з продажу майна банкрута - ЗАТ \"РОСЬ\" код 14187396 вул.30 років Перемоги, б.70, м.Черкаси, 18029",
    "vat": false
   },
@@ -139,7 +139,7 @@
    "price": 8550.0,
    "published": "2026-11-02T09:53:39.842000Z",
    "reminded": true,
-   "status": "active_awarded",
+   "status": "complete",
    "title": "аукціон з продажу майна банкрута - ЗАТ \"РОСЬ\" код 14187396 вул.30 років Перемоги, б.70, м.Черкаси, 18029",
    "vat": false
   },
@@ -154,7 +154,7 @@
    "price": 198.0,
    "published": "2026-11-02T10:08:49.256000Z",
    "reminded": true,
-   "status": "active_awarded",
+   "status": "complete",
    "title": "аукціон з продажу майна банкрута - ЗАТ \"РОСЬ\" код 14187396 вул.30 років Перемоги, б.70, м.Черкаси, 18029",
    "vat": false
   },
@@ -169,7 +169,7 @@
    "price": 3000.0,
    "published": "2026-11-02T10:09:54.278000Z",
    "reminded": true,
-   "status": "active_awarded",
+   "status": "complete",
    "title": "аукціон з продажу майна банкрута - ЗАТ \"РОСЬ\" код 14187396 вул.30 років Перемоги, б.70, м.Черкаси, 18029",
    "vat": false
   },
@@ -724,7 +724,7 @@
    "price": 2500.0,
    "published": "2026-11-20T08:19:05.392000Z",
    "reminded": true,
-   "status": "active_tendering",
+   "status": "unsuccessful",
    "title": "Довгострокова оренда приміщення під офіс, об’єкт торгівлі у м. Городище Черкаської області",
    "vat": true
   },
@@ -766,6 +766,6 @@
   "olx": [],
   "reminders": []
  },
- "subscribers_enc": "gAAAAABrFcR7CW05uDrNIyTlK_vaRzq-KfWMnk27QO5dbPtCsSyrCC-UuQslzdxRAmtOuEZj_e3V2xfdoqeO9uahgheOyn992TVwbPZAUtVPZflv43Jes2RfCTPAgJbDbOlvr1Z9CNw_",
+ "subscribers_enc": "gAAAAABrFdXGwtQoctYsanl99DTlArmOKy_gE-j4wdzoYDVM2y3jGlM0-dRozzqoPkgR7Pt729er-xg0h4aYDwFWexYHcO7PRA89t3pTBBxPMikBeZBHMnFmcEqP8_snVfpQBftf3v9m",
  "tg_offset": 657084803
 }
