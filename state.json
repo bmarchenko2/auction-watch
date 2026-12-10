@@ -1,5 +1,5 @@
 {
- "cursor": "2026-12-08T23:44:25.500000Z",
+ "cursor": "2026-12-10T04:38:24.578000Z",
  "dobrozem_max_id": 22737,
  "dobrozem_seen": [
   "L-000013739",
@@ -20,8 +20,8 @@
  ],
  "initialized": true,
  "last_report": "Prozorro/Доброзем: за добу нових лотів і оголошень немає.",
- "last_report_date": "09.12.2026",
- "last_sent": "2026-12-09T00:33:05.680645+00:00",
+ "last_report_date": "10.12.2026",
+ "last_sent": "2026-12-10T04:55:16.749157+00:00",
  "lots": {
   "BRD001-UA-20261019-37841": {
    "address": "Корсунь-шевченківський район/м.корсунь-шевченківський, вул.Перехреста Віталія (колишня 2-го Українського фронту), буд.1;",
@@ -349,7 +349,7 @@
    "price": 514800.0,
    "published": "2026-12-02T12:59:57.039000Z",
    "reminded": true,
-   "status": "active_tendering",
+   "status": "active_qualification",
    "title": "Пісок фракції понад 2 до 5 мм з відсівів дроблення щебеню ВП \"Хлистунівський кар'єр\"",
    "vat": true
   },
@@ -758,21 +758,6 @@
    "title": "Довгострокова оренда приміщення під офіс, об’єкт торгівлі у м. Городище Черкаської області",
    "vat": true
   },
-  "SPE001-UA-20261025-61431": {
-   "address": "Городище, вулиця Героїв Прикордонників ",
-   "area_ha": null,
-   "auction_date": "2026-11-10T09:55:00.000000Z",
-   "deadline": "2026-11-09T18:00:00.000000Z",
-   "id": "SPE001-UA-20261025-61431",
-   "kind": "мала приватизація",
-   "place": "Городище",
-   "price": 122248.0,
-   "published": "2026-10-25T10:13:36.495000Z",
-   "reminded": true,
-   "status": "unsuccessful",
-   "title": "Житловий будинок",
-   "vat": false
-  },
   "SPE001-UA-20261109-38529": {
    "address": "Городище, вулиця Героїв Прикордонників ",
    "area_ha": null,
@@ -796,6 +781,6 @@
   "olx": [],
   "reminders": []
  },
- "subscribers_enc": "gAAAAABrGb2gpM49HUNzgK3qQLNKpi5vw8Px0NCnvG2aDQrQBKxoz7k2ihkn_Us-g323gWhWIKLjClcu9wdYpNdO08FvblHxuG0u8BddgQMI_aq7zISDdNGlNhXH29jvB9-37mCSXCTR",
+ "subscribers_enc": "gAAAAABrGjCs62mFpP3C8czmhNZ3OoO6S0cKASBt6NtLtPM1ecStOIbzT6vSjMDLtTw_XU2nsQIBH3XGYWvyM2OqkMdSBnmybJGXASSAoJ6rj9jA65-oWcDTewzoY2uPAkuojvrIhfW3",
  "tg_offset": 657084803
 }
