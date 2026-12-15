@@ -1,6 +1,6 @@
 {
- "cursor": "2026-12-14T04:50:30.863000Z",
- "dobrozem_max_id": 22920,
+ "cursor": "2026-12-15T11:12:19.183000Z",
+ "dobrozem_max_id": 22985,
  "dobrozem_seen": [
   "L-000013739",
   "L-000016025",
@@ -20,8 +20,8 @@
  ],
  "initialized": true,
  "last_report": "Prozorro/Доброзем: за добу нових лотів і оголошень немає.",
- "last_report_date": "14.12.2026",
- "last_sent": "2026-12-14T04:51:17.914561+00:00",
+ "last_report_date": "15.12.2026",
+ "last_sent": "2026-12-15T11:12:27.179655+00:00",
  "lots": {
   "BRD001-UA-20261019-37841": {
    "address": "Корсунь-шевченківський район/м.корсунь-шевченківський, вул.Перехреста Віталія (колишня 2-го Українського фронту), буд.1;",
@@ -184,7 +184,7 @@
    "price": 40824.0,
    "published": "2026-11-29T19:10:20.399000Z",
    "reminded": true,
-   "status": "active_tendering",
+   "status": "active_auction",
    "title": "аукціон з продажу майна банкрута - ЗАТ \"РОСЬ\" код 14187396 вул.30 років Перемоги, б.70, м.Черкаси, 18029",
    "vat": false
   },
@@ -364,7 +364,7 @@
    "price": 74063484.0,
    "published": "2026-12-04T14:32:04.978000Z",
    "reminded": true,
-   "status": "active_qualification",
+   "status": "active_awarded",
    "title": "Камінь бутовий ВП \"Хлистунівський кар'єр\"",
    "vat": true
   },
@@ -379,7 +379,7 @@
    "price": 260490.0,
    "published": "2026-12-04T15:26:53.036000Z",
    "reminded": true,
-   "status": "active_qualification",
+   "status": "active_awarded",
    "title": "Щебенево-піщана суміш фракції від 0 до 40 мм включно ВП \"Хлистунівський кар'єр\"",
    "vat": true
   },
@@ -394,7 +394,7 @@
    "price": 175845.0,
    "published": "2026-12-04T14:49:01.213000Z",
    "reminded": true,
-   "status": "active_qualification",
+   "status": "active_awarded",
    "title": "Щебенево-піщана суміш фракції від 0 до 70 мм включно ВП \"Хлистунівський кар'єр\"",
    "vat": true
   },
@@ -409,7 +409,7 @@
    "price": 570000.0,
    "published": "2026-12-07T10:06:06.343000Z",
    "reminded": true,
-   "status": "active_tendering",
+   "status": "active_qualification",
    "title": "Щебенево-піщана суміш фракції від 0 до 70 мм включно ВП \"Хлистунівський кар'єр\"",
    "vat": true
   },
@@ -676,6 +676,6 @@
   "olx": [],
   "reminders": []
  },
- "subscribers_enc": "gAAAAABrIQ-SaIpg6kamspznNH_73_RmBJGRkVrdFh_D65-HeKCLUf6rizUpABT_kvvkDD1ta3A3--ljA1qu5LjeH_dEOSgeBvfuWAyyBQP9PilqTTvvpy8mHm6lJyHaPfA0bdoQMtqB",
+ "subscribers_enc": "gAAAAABrISCPxdsSLEU7T6oMSO9GHbVFPVWYzWwbUhzX8dpCUjIdKGqCf6GkpDu7PeJ6BxkMtI1LJrwLiO2RKQVlNzMK7dEvNVzr6J0M0BriJyvy-A-epS1_IudZSmVrpWmcifrlsGkI",
  "tg_offset": 657084803
 }
