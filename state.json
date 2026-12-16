@@ -1,5 +1,5 @@
 {
- "cursor": "2026-12-15T11:12:19.183000Z",
+ "cursor": "2026-12-16T06:54:14.256000Z",
  "dobrozem_max_id": 22985,
  "dobrozem_seen": [
   "L-000013739",
@@ -184,7 +184,7 @@
    "price": 40824.0,
    "published": "2026-11-29T19:10:20.399000Z",
    "reminded": true,
-   "status": "active_auction",
+   "status": "active_qualification",
    "title": "аукціон з продажу майна банкрута - ЗАТ \"РОСЬ\" код 14187396 вул.30 років Перемоги, б.70, м.Черкаси, 18029",
    "vat": false
   },
@@ -202,21 +202,6 @@
    "status": "unsuccessful",
    "title": "аукціон з продажу майна банкрута - ЗАТ \"РОСЬ\" код 14187396 вул.30 років Перемоги, б.70, м.Черкаси, 18029",
    "vat": false
-  },
-  "BSE001-UA-20261014-20000": {
-   "address": "Орловець, Цвітківська, 10",
-   "area_ha": 200.0,
-   "auction_date": "2026-11-16T10:50:00.000000Z",
-   "deadline": "2026-11-15T18:00:00.000000Z",
-   "id": "BSE001-UA-20261014-20000",
-   "kind": "продаж майна",
-   "place": "Орловець",
-   "price": 239400.0,
-   "published": "2026-10-14T06:08:26.636000Z",
-   "reminded": true,
-   "status": "unsuccessful",
-   "title": "Продаж нерухомого майна державних банків за адресою: Черкаська обл., с. Орловець, вул. Цвітківська, 10",
-   "vat": true
   },
   "BSE001-UA-20261109-93557": {
    "address": "Хлистунівка, Заводська вулиця",
@@ -244,7 +229,7 @@
    "price": 239400.0,
    "published": "2026-11-16T11:45:57.862000Z",
    "reminded": true,
-   "status": "active_tendering",
+   "status": "unsuccessful",
    "title": "Продаж нерухомого майна державних банків за адресою: Черкаська обл., с. Орловець, вул. Цвітківська, 10",
    "vat": true
   },
@@ -364,7 +349,7 @@
    "price": 74063484.0,
    "published": "2026-12-04T14:32:04.978000Z",
    "reminded": true,
-   "status": "active_awarded",
+   "status": "complete",
    "title": "Камінь бутовий ВП \"Хлистунівський кар'єр\"",
    "vat": true
   },
@@ -379,7 +364,7 @@
    "price": 260490.0,
    "published": "2026-12-04T15:26:53.036000Z",
    "reminded": true,
-   "status": "active_awarded",
+   "status": "complete",
    "title": "Щебенево-піщана суміш фракції від 0 до 40 мм включно ВП \"Хлистунівський кар'єр\"",
    "vat": true
   },
@@ -394,7 +379,7 @@
    "price": 175845.0,
    "published": "2026-12-04T14:49:01.213000Z",
    "reminded": true,
-   "status": "active_awarded",
+   "status": "complete",
    "title": "Щебенево-піщана суміш фракції від 0 до 70 мм включно ВП \"Хлистунівський кар'єр\"",
    "vat": true
   },
@@ -676,6 +661,6 @@
   "olx": [],
   "reminders": []
  },
- "subscribers_enc": "gAAAAABrIidS0VeT_Xf6WgweQBZlNilhbz9XqeIo23ndwnQIz0KrmLk-AsNnNpuP38qcJsdzDjxBiaKHxhwHNrzqKY_NQNZzmNgjylIWLQGi6eNJAL2yOo39YPYtvKO_6luhmVvDMgpa",
+ "subscribers_enc": "gAAAAABrIjWVWJ0P4jBK1DfJ4w9nuuLiNRfhLJLMXG3AEMrbakXGEkKZ2iqgDTFBr0l7PeKw2LaZsQpISPFNzT0xGza9pQvK8pV6S-BDB0NTL64wcdzS59RUmuikSr0JW1cHfz19PKnG",
  "tg_offset": 657084803
 }
