@@ -1,5 +1,5 @@
 {
- "cursor": "2026-12-24T19:05:58.187000Z",
+ "cursor": "2026-12-25T18:20:23.610000Z",
  "dobrozem_max_id": 23289,
  "dobrozem_seen": [
   "L-000013739",
@@ -19,9 +19,9 @@
   "L-000021481"
  ],
  "initialized": true,
- "last_report": "Prozorro/Доброзем: за добу нових лотів і оголошень немає.",
- "last_report_date": "24.12.2026",
- "last_sent": "2026-12-24T19:47:49.677712+00:00",
+ "last_report": "⏰ <b>До кінця заявок ≤ 10 днів (1)</b>\n• <b>Корсунь-Шевченківський</b> · оренда майна · старт 5 000 грн\n  Довгострокова оренда нежитлового приміщення 62,3 м², м. Корсунь-Шевченківський Черкаська область\n  Опубліковано 16.12.2026 · Заявки до 04.01.2027 20:00, торги 05.01.2027 12:05\n  https://prozorro.sale/auction/RLE001-UA-20261216-58786",
+ "last_report_date": "25.12.2026",
+ "last_sent": "2026-12-25T19:35:12.925716+00:00",
  "lots": {
   "BRD001-UA-20261129-45781": {
    "address": "Корсунь-шевченківський район/м.корсунь-шевченківський, вул.Перехреста Віталія (колишня 2-го Українського фронту), буд.1;",
@@ -543,7 +543,7 @@
    "place": "Корсунь-Шевченківський",
    "price": 5000.0,
    "published": "2026-12-16T12:17:13.618000Z",
-   "reminded": false,
+   "reminded": true,
    "status": "active_tendering",
    "title": "Довгострокова оренда нежитлового приміщення 62,3 м², м. Корсунь-Шевченківський Черкаська область",
    "vat": true
@@ -571,6 +571,6 @@
   "olx": [],
   "reminders": []
  },
- "subscribers_enc": "gAAAAABrLnFY6GWaB-aeOblpqElkjCV3-fqlSl-mmyHDXnF_m2sHiG61-W7jgsjNrZOmLlBsaGz-bVVhMTODd1BOjSyx-57y_Ksa89r4o9cD7IbB4pOE5C4hYtewa7QO98OFlwdoBLKf",
+ "subscribers_enc": "gAAAAABrLsVo_OULn6yAdUm2_VXt78yMZhm1wniWbLJt1AM5Z1ODKOMd1iCb_BwoKJm6VabJpBLSTBgkb6gfZmRKZ5hKJRgzBjYcaMkhLRx5rcxNSfU2QECOO7rnytvE4RPUDs5YfwAH",
  "tg_offset": 657084803
 }
