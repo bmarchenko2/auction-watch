@@ -1,5 +1,5 @@
 {
- "cursor": "2026-12-25T18:20:23.610000Z",
+ "cursor": "2026-12-26T18:34:03.260000Z",
  "dobrozem_max_id": 23289,
  "dobrozem_seen": [
   "L-000013739",
@@ -19,9 +19,9 @@
   "L-000021481"
  ],
  "initialized": true,
- "last_report": "⏰ <b>До кінця заявок ≤ 10 днів (1)</b>\n• <b>Корсунь-Шевченківський</b> · оренда майна · старт 5 000 грн\n  Довгострокова оренда нежитлового приміщення 62,3 м², м. Корсунь-Шевченківський Черкаська область\n  Опубліковано 16.12.2026 · Заявки до 04.01.2027 20:00, торги 05.01.2027 12:05\n  https://prozorro.sale/auction/RLE001-UA-20261216-58786",
- "last_report_date": "25.12.2026",
- "last_sent": "2026-12-25T19:35:12.925716+00:00",
+ "last_report": "Prozorro/Доброзем: за добу нових лотів і оголошень немає.",
+ "last_report_date": "26.12.2026",
+ "last_sent": "2026-12-26T18:39:06.635490+00:00",
  "lots": {
   "BRD001-UA-20261129-45781": {
    "address": "Корсунь-шевченківський район/м.корсунь-шевченківський, вул.Перехреста Віталія (колишня 2-го Українського фронту), буд.1;",
@@ -34,7 +34,7 @@
    "price": 40824.0,
    "published": "2026-11-29T19:10:20.399000Z",
    "reminded": true,
-   "status": "active_awarded",
+   "status": "complete",
    "title": "аукціон з продажу майна банкрута - ЗАТ \"РОСЬ\" код 14187396 вул.30 років Перемоги, б.70, м.Черкаси, 18029",
    "vat": false
   },
@@ -571,6 +571,6 @@
   "olx": [],
   "reminders": []
  },
- "subscribers_enc": "gAAAAABrL7jBIIVMBIsTpNYNV02tEwRlkL4R94_qDPP_DnFDi3qoQNKCfyklESARQSvmq9r-Wm27v9vQzrpFuunykVOYGQrpAndMvjVjzpXvmT8tXmIFjvyekN588ZDCvE515-N15L6j",
+ "subscribers_enc": "gAAAAABrMAnJ3yZyiJIPY_of0XP52fRDKBClpGGrCyBnZKcjk7o3_tyAPuc8rti-Q8wh9h72TLR-KMIaXLSBlNGdoS7tjLzDewnI1WHc9WCtauPaAcKwKgHfPdCOwM8LaHzutNv_XCh_",
  "tg_offset": 657084803
 }
