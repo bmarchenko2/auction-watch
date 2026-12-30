@@ -1,5 +1,5 @@
 {
- "cursor": "2026-12-29T21:04:42.087000Z",
+ "cursor": "2026-12-30T20:03:49.765000Z",
  "dobrozem_max_id": 23396,
  "dobrozem_seen": [
   "L-000013739",
@@ -20,8 +20,8 @@
  ],
  "initialized": true,
  "last_report": "Prozorro/Доброзем: за добу нових лотів і оголошень немає.",
- "last_report_date": "29.12.2026",
- "last_sent": "2026-12-29T21:04:53.745874+00:00",
+ "last_report_date": "30.12.2026",
+ "last_sent": "2026-12-30T20:34:24.365002+00:00",
  "lots": {
   "BRD001-UA-20261129-45781": {
    "address": "Корсунь-шевченківський район/м.корсунь-шевченківський, вул.Перехреста Віталія (колишня 2-го Українського фронту), буд.1;",
@@ -304,7 +304,7 @@
    "price": 32770.03,
    "published": "2026-11-30T08:13:55.519000Z",
    "reminded": true,
-   "status": "active_tendering",
+   "status": "unsuccessful",
    "title": "Продаж права оренди земельної ділянки комунальної власності, 03.07 Для будівництва та обслуговування будівель торгівлі, площею 0,0750 га, кадастровий номер 7120",
    "vat": false
   },
@@ -319,7 +319,7 @@
    "price": 59442.3,
    "published": "2026-11-30T08:07:25.144000Z",
    "reminded": true,
-   "status": "active_tendering",
+   "status": "unsuccessful",
    "title": "Продаж права оренди земельної ділянки комунальної власності, 03.07 Для будівництва та обслуговування будівель торгівлі, площею 0,1500 га, кадастровий номер 7120",
    "vat": false
   },
@@ -334,7 +334,7 @@
    "price": 71370.0,
    "published": "2026-11-30T07:48:12.110000Z",
    "reminded": true,
-   "status": "active_tendering",
+   "status": "unsuccessful",
    "title": "Продаж земельної ділянки комунальної власності, кадастровий номер 7120388000:01:001:0739, площею – 0,1700 га, цільове призначення: 02.01 Для будівництва і обслу",
    "vat": false
   },
@@ -421,6 +421,6 @@
   "olx": [],
   "reminders": []
  },
- "subscribers_enc": "gAAAAABrNRCpveTaBeFcQVMbnBJCJhpYKzwj9CPiYO1b9ylT8LU5-isSlscc7Be7zDzOobYzf5Zin3tZQq6-JTl-vsjvQZT1JO_Qt-JLFB4CadQtG9yNDhXhlTlITgQnmEHlvvA7jnTP",
+ "subscribers_enc": "gAAAAABrNWrGGsESXhdSX4JwrEDwNK58u1G3onXdXWUAcTldUEksKWFkUluy-60mtWw7gyz9907ou0t7BqPRXzj8UklHwV41a35KBa2yZrTWlqafXhy_zyTvQPCw9Skc_yVgW7h_7JD9",
  "tg_offset": 657084803
 }
