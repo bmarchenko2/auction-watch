@@ -1,6 +1,6 @@
 {
- "cursor": "2026-12-30T20:03:49.765000Z",
- "dobrozem_max_id": 23396,
+ "cursor": "2026-12-31T20:22:32.293000Z",
+ "dobrozem_max_id": 23450,
  "dobrozem_seen": [
   "L-000013739",
   "L-000016025",
@@ -16,12 +16,13 @@
   "L-000020601",
   "L-000020755",
   "L-000021417",
-  "L-000021481"
+  "L-000021481",
+  "L-000023361"
  ],
  "initialized": true,
- "last_report": "Prozorro/Доброзем: за добу нових лотів і оголошень немає.",
- "last_report_date": "30.12.2026",
- "last_sent": "2026-12-30T20:34:24.365002+00:00",
+ "last_report": "🟩 <b>Доброзем: нова земля від 1 га (1)</b>\n• <b>Хлистунівка</b> · 2.1924 га · 350 000 ₴ · дохідність 4.29% · створено 24.12.2026\n  Черкаська область, Городищенський район, Хлистунівська сільська рада\n  https://dobrozem.com.ua/offer/view/L-000023361",
+ "last_report_date": "31.12.2026",
+ "last_sent": "2026-12-31T20:47:35.744881+00:00",
  "lots": {
   "BRD001-UA-20261129-45781": {
    "address": "Корсунь-шевченківський район/м.корсунь-шевченківський, вул.Перехреста Віталія (колишня 2-го Українського фронту), буд.1;",
@@ -49,7 +50,7 @@
    "price": 21000.0,
    "published": "2026-12-19T12:08:34.682000Z",
    "reminded": true,
-   "status": "active_qualification",
+   "status": "pending_payment",
    "title": "аукціон з продажу майна банкрута - ЗАТ \"РОСЬ\" код 14187396 вул.30 років Перемоги, б.70, м.Черкаси, 18029",
    "vat": false
   },
@@ -421,6 +422,6 @@
   "olx": [],
   "reminders": []
  },
- "subscribers_enc": "gAAAAABrNmU1kxgQD1OX6fok8b6YkSpA862FnJuJol3UeShwRWQAtO41Jx6VDEm3TRDzqcx76UMTIkiyylkAoJORnFfx-tfMqoV9xgbCWI_-V0R2WgtQeOXS5wgQTesFXFOd4isq7_Ie",
+ "subscribers_enc": "gAAAAABrNr9hSZksVHd3wthSV7rN9FeawV6LgetnPtc8IjTq1f0Spg4O_ZSztEZ3K-fnXUtUKFQj4I7CLVTSlJrOrGqsSOPyLpanJeIevZ4oNmqdc9bEDY9PhOU77N2pIeGioNzIpapS",
  "tg_offset": 657084803
 }
