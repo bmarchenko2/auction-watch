@@ -1,5 +1,5 @@
 {
- "cursor": "2026-12-31T20:22:32.293000Z",
+ "cursor": "2027-01-01T21:09:18.204000Z",
  "dobrozem_max_id": 23450,
  "dobrozem_seen": [
   "L-000013739",
@@ -20,9 +20,9 @@
   "L-000023361"
  ],
  "initialized": true,
- "last_report": "🟩 <b>Доброзем: нова земля від 1 га (1)</b>\n• <b>Хлистунівка</b> · 2.1924 га · 350 000 ₴ · дохідність 4.29% · створено 24.12.2026\n  Черкаська область, Городищенський район, Хлистунівська сільська рада\n  https://dobrozem.com.ua/offer/view/L-000023361",
- "last_report_date": "31.12.2026",
- "last_sent": "2026-12-31T20:47:35.744881+00:00",
+ "last_report": "Prozorro/Доброзем: за добу нових лотів і оголошень немає.",
+ "last_report_date": "01.01.2027",
+ "last_sent": "2027-01-01T21:10:19.250257+00:00",
  "lots": {
   "BRD001-UA-20261129-45781": {
    "address": "Корсунь-шевченківський район/м.корсунь-шевченківський, вул.Перехреста Віталія (колишня 2-го Українського фронту), буд.1;",
@@ -422,6 +422,6 @@
   "olx": [],
   "reminders": []
  },
- "subscribers_enc": "gAAAAABrOAJ80cjzn0dNAzhSsmyqdrauW6NQ67vwW8bccOp3amhXhfxXHbmm4PI-CBpM1RGg4RIdGkOpSY_Lpml2FpRPEF0uzPn38BK2M762myyqRX3ba4Q4LFryd6ap1zzPOUhnSSUd",
+ "subscribers_enc": "gAAAAABrOBY4ePa9-qEHZps9k6wB_g9XyZ9zbTX_NySwRfW2BrNkvJtPAIWp1169mepOpdhkfgyIDdE7mcE1GO1Y-MLRmmFrC5SUNzLdcvdaSfRlkSzaaEE_2bTGjv2VEvpC841nGxbl",
  "tg_offset": 657084803
 }
