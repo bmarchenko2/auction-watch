@@ -1,5 +1,5 @@
 {
- "cursor": "2027-01-01T21:09:18.204000Z",
+ "cursor": "2027-01-02T18:38:04.511000Z",
  "dobrozem_max_id": 23450,
  "dobrozem_seen": [
   "L-000013739",
@@ -21,8 +21,8 @@
  ],
  "initialized": true,
  "last_report": "Prozorro/Доброзем: за добу нових лотів і оголошень немає.",
- "last_report_date": "01.01.2027",
- "last_sent": "2027-01-01T21:10:19.250257+00:00",
+ "last_report_date": "02.01.2027",
+ "last_sent": "2027-01-02T19:14:16.397203+00:00",
  "lots": {
   "BRD001-UA-20261129-45781": {
    "address": "Корсунь-шевченківський район/м.корсунь-шевченківський, вул.Перехреста Віталія (колишня 2-го Українського фронту), буд.1;",
@@ -422,6 +422,6 @@
   "olx": [],
   "reminders": []
  },
- "subscribers_enc": "gAAAAABrOJHfOCB7kmgoQe0iOqAv6hET1m123t5YrFnV7Xenl-iHPnJ_HuQnTKK15eK6rcrSEoZvxYNx9DHDX2KWlaf0mCBYKbmmxUpFsAMnn3_xK6cVBenVweQMNzTtcauq7aBqAGk3",
+ "subscribers_enc": "gAAAAABrOUyHt4MgbsasE3cdip6FT6Gp73vPgf59cdhL1aLlfEv18Kqkaa2evJnThsgBp2_vWZBmc0LcEQ-DXPLfICeX6NGe4DFoE0PrN4-ORW-T1THvpxgEziE8uedYjaa38tsWYLve",
  "tg_offset": 657084803
 }
